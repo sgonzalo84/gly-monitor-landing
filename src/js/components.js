@@ -66,6 +66,10 @@ class GlymoLandingHeader extends HTMLElement {
     document.documentElement.classList.toggle("dark", isDark);
     this.themeToggleLightIcon.classList.toggle("hidden", !isDark);
     this.themeToggleDarkIcon.classList.toggle("hidden", isDark);
+    this.themeToggleBtn.setAttribute(
+      "aria-label",
+      isDark ? "Activar modo claro" : "Activar modo oscuro"
+    );
   }
 
   toggleMenu(shouldOpen) {
@@ -84,6 +88,11 @@ class GlymoLandingHeader extends HTMLElement {
         this.menuIcon.classList.remove("hidden");
         this.closeIcon.classList.add("hidden");
       }
+      this.mobileMenuButton.setAttribute("aria-expanded", String(shouldOpen));
+      this.mobileMenuButton.setAttribute(
+        "aria-label",
+        shouldOpen ? "Cerrar menú" : "Abrir menú"
+      );
     }
   }
 
@@ -99,8 +108,8 @@ class GlymoLandingHeader extends HTMLElement {
                 <img
                     alt="Logo de Glymo"
                     class="w-9 h-9"
-                    height="50"
-                    width="50"
+                    height="36"
+                    width="36"
                     src="./assets/logo/glymo-logo.webp"
                     loading="eager"
                 />
@@ -142,6 +151,8 @@ class GlymoLandingHeader extends HTMLElement {
             <button
               class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-500 dark:text-gray-300 focus:outline-none focus:ring-2 focus:ring-primary"
               id="theme-toggle"
+              type="button"
+              aria-label="Cambiar tema"
             >
               <svg class="icon hidden"
                 id="theme-toggle-dark-icon"
@@ -154,6 +165,10 @@ class GlymoLandingHeader extends HTMLElement {
             <button
               class="md:hidden p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-500 dark:text-gray-300 focus:outline-none focus:ring-2 focus:ring-primary"
               id="mobile-menu-button"
+              type="button"
+              aria-label="Abrir menú"
+              aria-expanded="false"
+              aria-controls="mobile-menu"
             >
               <svg class="icon" id="menu-icon" aria-hidden="true"><use href="/assets/icons.svg#menu"></use></svg>
               <svg class="icon hidden" id="close-icon" aria-hidden="true"><use href="/assets/icons.svg#close"></use></svg>
@@ -216,9 +231,9 @@ class GlymoLandingFooter extends HTMLElement {
             <div class="flex items-center md:justify-center gap-2 mb-4">
               <img
                 alt="Logo de Glymo"
-                height="50px"
-                width="50px"
-                src="./assets/logo/logo-50x50.png"
+                height="50"
+                width="50"
+                src="./assets/logo/glymo-logo.webp"
                 loading="lazy"
               />
               <span
