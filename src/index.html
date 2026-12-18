@@ -25,7 +25,7 @@
     />
     <meta
       property="og:image"
-      content="https://www.glymo.es/assets/img/og-glymo.png"
+      content="https://www.glymo.es/og-glymo.png"
     />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -41,18 +41,15 @@
     />
     <meta
       name="twitter:image"
-      content="https://www.glymo.es/assets/img/og-glymo.png"
+      content="https://www.glymo.es/og-glymo.png"
     />
 
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="preload"
-      href="https://fonts.googleapis.com/icon?family=Material+Icons+Round"
-      as="style"
-      onload="
-        this.onload = null;
-        this.rel = 'stylesheet';
-      "
+      href="/assets/fonts/plus-jakarta-sans-latin-wght.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
     />
     <link rel="stylesheet" href="./output.css" />
     <link
@@ -85,12 +82,6 @@
       href="./assets/favicon/apple-touch-icon.png"
     />
 
-    <noscript>
-      <link
-        href="https://fonts.googleapis.com/icon?family=Material+Icons+Round"
-        rel="stylesheet"
-      />
-    </noscript>
 
     <!-- Datos estructurados -->
     <script type="application/ld+json">
@@ -149,6 +140,30 @@
           },
           {
             "@type": "Question",
+            "name": "¿Cuántas fotos puedo analizar con inteligencia artificial?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Puedes analizar hasta 3 fotos al día. El resto de comidas las puedes registrar sin límite con el escáner de código de barras o desde tu catálogo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿De dónde salen los datos de los productos escaneados?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "De Open Food Facts, una base de datos abierta y colaborativa de productos de alimentación. Cuando registras un producto escaneado, se guarda en tu catálogo junto con la porción que sueles tomar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo funcionan las sugerencias de comidas?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Glymo revisa lo que has registrado en las últimas dos semanas y te propone repetir los desayunos, almuerzos y meriendas que más se repiten. Con un toque los añades a tu día."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "¿Qué es BEDCA?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -160,7 +175,7 @@
             "name": "¿Glymo es gratuita?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Actualmente, Glymo es gratuita. En el futuro podrían incorporarse opciones como publicidad para ayudar a cubrir los costes de mantenimiento y desarrollo de la plataforma."
+              "text": "Sí. Glymo es gratuita: te registras y usas todas sus funciones sin pagar nada."
             }
           }
         ]
@@ -178,30 +193,25 @@
         <div
           class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center"
         >
-          <span
-            class="inline-block py-1 px-3 rounded-full bg-accent-blue dark:bg-accent-blue-dark text-blue-800 dark:text-blue-100 text-xs font-semibold tracking-wide uppercase mb-6"
-          >
-            Ahora en Beta Abierta
-          </span>
-
           <h1
             class="text-4xl sm:text-5xl md:text-6xl font-display font-bold tracking-tight text-gray-900 dark:text-white mb-6"
           >
-            Cuenta tus calorías y macros, <br class="hidden md:block" />
+            Haz una foto a tu plato. <br class="hidden md:block" />
             <span
               class="text-transparent bg-clip-text bg-linear-to-r from-primary to-purple-600"
             >
-              sin complicaciones.
+              Glymo hace las cuentas.
             </span>
           </h1>
 
-          <h2
+          <p
             class="mt-4 max-w-2xl mx-auto text-xl text-gray-600 dark:text-gray-300"
           >
-            Registra tus comidas con una foto, escaneando un código de barras o
-            desde tu propio catálogo. Glymo calcula tus objetivos de calorías y
-            macronutrientes y te muestra tu progreso en gráficas y calendario.
-          </h2>
+            La app de nutrición gratuita y en español. Calcula tus objetivos de
+            calorías y macros para perder peso, mantenerte o ganar masa muscular,
+            y registra lo que comes con una foto, el código de barras o la base
+            de alimentos española BEDCA.
+          </p>
 
           <!-- CTA -->
           <div class="mt-10 flex justify-center gap-4">
@@ -213,34 +223,29 @@
             </a>
           </div>
 
-          <!-- Macros -->
+          <!-- Diferenciales -->
           <ul
             class="mt-8 flex flex-wrap justify-center gap-2 text-sm font-medium"
           >
             <li
-              class="px-3 py-1 rounded-full bg-orange-100 text-orange-800 dark:bg-orange-900/40 dark:text-orange-200"
+              class="px-3 py-1 rounded-full bg-green-100 text-green-800 dark:bg-green-900/40 dark:text-green-200"
             >
-              Calorías
+              Gratis
             </li>
             <li
-              class="px-3 py-1 rounded-full bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-200"
+              class="px-3 py-1 rounded-full bg-orange-100 text-orange-800 dark:bg-orange-900/40 dark:text-orange-200"
             >
-              Proteínas
+              En español
             </li>
             <li
               class="px-3 py-1 rounded-full bg-pink-100 text-pink-800 dark:bg-pink-900/40 dark:text-pink-200"
             >
-              Carbohidratos
+              Alimentos de BEDCA
             </li>
             <li
-              class="px-3 py-1 rounded-full bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-200"
+              class="px-3 py-1 rounded-full bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-200"
             >
-              Grasas
-            </li>
-            <li
-              class="px-3 py-1 rounded-full bg-green-100 text-green-800 dark:bg-green-900/40 dark:text-green-200"
-            >
-              Fibra
+              Web, Android e iOS
             </li>
           </ul>
 
@@ -257,9 +262,8 @@
                 <div
                   class="flex items-center gap-2 mb-3 text-sm font-semibold text-gray-900 dark:text-white"
                 >
-                  <span class="material-icons-round text-primary text-lg"
-                    >photo_camera</span
-                  >
+                  <svg class="icon text-primary text-lg"
+                     aria-hidden="true"><use href="/assets/icons.svg#photo_camera"></use></svg>
                   Haz una foto
                 </div>
                 <svg viewBox="0 0 200 200" class="w-full h-auto rounded-xl">
@@ -305,9 +309,8 @@
               >
                 <div class="flex items-center justify-between mb-5">
                   <div class="flex items-center gap-2">
-                    <span class="material-icons-round text-primary text-xl"
-                      >today</span
-                    >
+                    <svg class="icon text-primary text-xl"
+                       aria-hidden="true"><use href="/assets/icons.svg#today"></use></svg>
                     <span class="font-semibold text-gray-900 dark:text-white"
                       >Tu día</span
                     >
@@ -389,9 +392,8 @@
                 <div
                   class="flex items-center gap-2 mb-3 text-sm font-semibold text-gray-900 dark:text-white"
                 >
-                  <span class="material-icons-round text-primary text-lg"
-                    >qr_code_scanner</span
-                  >
+                  <svg class="icon text-primary text-lg"
+                     aria-hidden="true"><use href="/assets/icons.svg#qr_code_scanner"></use></svg>
                   Escanea
                 </div>
                 <div class="rounded-xl bg-white border border-gray-200 p-2">
@@ -470,7 +472,7 @@
             </h2>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+          <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-8">
             <!-- Objetivos personalizados -->
             <div
               class="animate-enter bg-surface-light dark:bg-surface-dark rounded-xl p-8 shadow-lg border border-gray-100 dark:border-gray-800 hover:shadow-xl transition-shadow duration-300"
@@ -478,9 +480,7 @@
               <div
                 class="w-12 h-12 bg-slate-100 dark:bg-slate-900/30 rounded-lg flex items-center justify-center mb-6 text-slate-600 dark:text-slate-400"
               >
-                <span class="material-icons-round text-2xl" aria-hidden="true">
-                  calculate
-                </span>
+                <svg class="icon text-2xl" aria-hidden="true"><use href="/assets/icons.svg#calculate"></use></svg>
               </div>
               <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">
                 Objetivos personalizados
@@ -499,9 +499,7 @@
               <div
                 class="w-12 h-12 bg-pink-100 dark:bg-pink-900/30 rounded-lg flex items-center justify-center mb-6 text-primary"
               >
-                <span class="material-icons-round text-2xl" aria-hidden="true">
-                  photo_camera
-                </span>
+                <svg class="icon text-2xl" aria-hidden="true"><use href="/assets/icons.svg#photo_camera"></use></svg>
               </div>
               <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">
                 Registra comidas con una foto
@@ -519,9 +517,7 @@
               <div
                 class="w-12 h-12 bg-blue-100 dark:bg-blue-900/30 rounded-lg flex items-center justify-center mb-6 text-blue-600 dark:text-blue-400"
               >
-                <span class="material-icons-round text-2xl" aria-hidden="true">
-                  qr_code_scanner
-                </span>
+                <svg class="icon text-2xl" aria-hidden="true"><use href="/assets/icons.svg#qr_code_scanner"></use></svg>
               </div>
               <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">
                 Escáner de código de barras
@@ -539,9 +535,7 @@
               <div
                 class="w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-lg flex items-center justify-center mb-6 text-green-600 dark:text-green-400"
               >
-                <span class="material-icons-round text-2xl" aria-hidden="true">
-                  menu_book
-                </span>
+                <svg class="icon text-2xl" aria-hidden="true"><use href="/assets/icons.svg#menu_book"></use></svg>
               </div>
               <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">
                 Catálogo propio y base BEDCA
@@ -559,16 +553,32 @@
               <div
                 class="w-12 h-12 bg-yellow-100 dark:bg-yellow-900/30 rounded-lg flex items-center justify-center mb-6 text-yellow-600 dark:text-yellow-400"
               >
-                <span class="material-icons-round text-2xl" aria-hidden="true">
-                  bar_chart
-                </span>
+                <svg class="icon text-2xl" aria-hidden="true"><use href="/assets/icons.svg#bar_chart"></use></svg>
               </div>
               <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">
-                Gráficas de progreso
+                Estadísticas de progreso
               </h3>
               <p class="text-gray-600 dark:text-gray-300">
-                Compara cada semana tus calorías con tu objetivo y mira qué
-                porcentaje de cada macro alcanzas día a día.
+                Controla tu presupuesto semanal de calorías, el reparto de tus
+                macros y tu racha de días registrados.
+              </p>
+            </div>
+
+            <!-- Peso -->
+            <div
+              class="animate-enter bg-surface-light dark:bg-surface-dark rounded-xl p-8 shadow-lg border border-gray-100 dark:border-gray-800 hover:shadow-xl transition-shadow duration-300"
+            >
+              <div
+                class="w-12 h-12 bg-purple-100 dark:bg-purple-900/30 rounded-lg flex items-center justify-center mb-6 text-purple-600 dark:text-purple-400"
+              >
+                <svg class="icon text-2xl" aria-hidden="true"><use href="/assets/icons.svg#monitor_weight"></use></svg>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">
+                Seguimiento de peso
+              </h3>
+              <p class="text-gray-600 dark:text-gray-300">
+                Anota tu peso y mira cómo evoluciona. Si pasa una semana sin
+                registrarlo, Glymo te lo recuerda.
               </p>
             </div>
 
@@ -579,9 +589,7 @@
               <div
                 class="w-12 h-12 bg-cyan-100 dark:bg-cyan-900/30 rounded-lg flex items-center justify-center mb-6 text-cyan-600 dark:text-cyan-400"
               >
-                <span class="material-icons-round text-2xl" aria-hidden="true">
-                  calendar_month
-                </span>
+                <svg class="icon text-2xl" aria-hidden="true"><use href="/assets/icons.svg#calendar_month"></use></svg>
               </div>
               <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">
                 Calendario de comidas
@@ -589,6 +597,24 @@
               <p class="text-gray-600 dark:text-gray-300">
                 Consulta tus comidas de la semana y repítelas en otros días con
                 un par de toques.
+              </p>
+            </div>
+
+            <!-- Sugerencias -->
+            <div
+              class="animate-enter bg-surface-light dark:bg-surface-dark rounded-xl p-8 shadow-lg border border-gray-100 dark:border-gray-800 hover:shadow-xl transition-shadow duration-300"
+            >
+              <div
+                class="w-12 h-12 bg-orange-100 dark:bg-orange-900/30 rounded-lg flex items-center justify-center mb-6 text-orange-600 dark:text-orange-400"
+              >
+                <svg class="icon text-2xl" aria-hidden="true"><use href="/assets/icons.svg#star_shine"></use></svg>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">
+                Sugerencias de comidas
+              </h3>
+              <p class="text-gray-600 dark:text-gray-300">
+                Glymo recuerda tus desayunos, almuerzos y meriendas habituales
+                y te propone repetirlos con un solo toque.
               </p>
             </div>
           </div>
@@ -624,9 +650,8 @@
               <div
                 class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white dark:bg-gray-800 text-primary text-sm font-semibold shadow-sm"
               >
-                <span class="material-icons-round text-sm"
-                  >restaurant_menu</span
-                >
+                <svg class="icon text-sm"
+                   aria-hidden="true"><use href="/assets/icons.svg#restaurant"></use></svg>
                 Catálogo y recetas
               </div>
               <h2
@@ -644,9 +669,7 @@
                 <li
                   class="flex items-center gap-3 text-gray-700 dark:text-gray-300"
                 >
-                  <span class="material-icons-round text-green-500">
-                    check_circle
-                  </span>
+                  <svg class="icon text-green-500" aria-hidden="true"><use href="/assets/icons.svg#check_circle"></use></svg>
                   <span
                     >Guarda recetas personalizadas, como tu “Avena con
                     chía”</span
@@ -655,25 +678,22 @@
                 <li
                   class="flex items-center gap-3 text-gray-700 dark:text-gray-300"
                 >
-                  <span class="material-icons-round text-green-500"
-                    >check_circle</span
-                  >
+                  <svg class="icon text-green-500"
+                     aria-hidden="true"><use href="/assets/icons.svg#check_circle"></use></svg>
                   <span>Consulta la información nutricional por receta o por 100 g</span>
                 </li>
                 <li
                   class="flex items-center gap-3 text-gray-700 dark:text-gray-300"
                 >
-                  <span class="material-icons-round text-green-500"
-                    >check_circle</span
-                  >
+                  <svg class="icon text-green-500"
+                     aria-hidden="true"><use href="/assets/icons.svg#check_circle"></use></svg>
                   <span>Accede a la lista de alimentos de la base BEDCA</span>
                 </li>
                 <li
                   class="flex items-center gap-3 text-gray-700 dark:text-gray-300"
                 >
-                  <span class="material-icons-round text-green-500"
-                    >check_circle</span
-                  >
+                  <svg class="icon text-green-500"
+                     aria-hidden="true"><use href="/assets/icons.svg#check_circle"></use></svg>
                   <span>
                     Crea alimentos propios con su información nutricional
                   </span>
@@ -681,10 +701,19 @@
                 <li
                   class="flex items-center gap-3 text-gray-700 dark:text-gray-300"
                 >
-                  <span class="material-icons-round text-green-500"
-                    >check_circle</span
-                  >
+                  <svg class="icon text-green-500"
+                     aria-hidden="true"><use href="/assets/icons.svg#check_circle"></use></svg>
                   <span>Repite con un toque lo que comiste ayer</span>
+                </li>
+                <li
+                  class="flex items-center gap-3 text-gray-700 dark:text-gray-300"
+                >
+                  <svg class="icon text-green-500"
+                     aria-hidden="true"><use href="/assets/icons.svg#check_circle"></use></svg>
+                  <span>
+                    Comparte tus recetas con un enlace para que otros las
+                    guarden en su catálogo
+                  </span>
                 </li>
               </ul>
             </div>
@@ -736,10 +765,10 @@
                 Cuéntanos sobre ti
               </h3>
               <p class="text-gray-600 dark:text-gray-300">
-                Al registrarte indicas tus datos físicos básicos y tus
-                objetivos. Con ellos calculamos tus calorías y macros diarios.
-                ¿Tu nutricionista te ha dado otros? Puedes cambiarlos a mano en
-                los ajustes.
+                Indica tu sexo, edad, peso y altura, tu nivel de actividad y tu
+                objetivo: perder peso, mantenerte o ganar, y a qué ritmo. Con
+                eso calculamos tus calorías y macros diarios. ¿Tu nutricionista
+                te ha dado otros? Puedes cambiarlos a mano en los ajustes.
               </p>
             </div>
             <div
@@ -770,8 +799,9 @@
                 Sigue tu progreso
               </h3>
               <p class="text-gray-600 dark:text-gray-300">
-                Consulta cuánto te queda por consumir hoy, revisa tus gráficas
-                semanales y organiza tus comidas en el calendario.
+                Consulta cuánto te queda por consumir hoy, revisa tus
+                estadísticas semanales, anota tu peso y organiza tus comidas en
+                el calendario.
               </p>
             </div>
           </div>
@@ -788,7 +818,7 @@
             <div class="lg:w-1/2 space-y-6">
               <span
                 class="text-primary font-semibold tracking-wide uppercase text-sm"
-                >Seguimiento
+                >Estadísticas
               </span>
               <h2
                 class="text-3xl md:text-4xl font-display font-bold text-gray-900 dark:text-white"
@@ -796,13 +826,63 @@
                 Ve cómo avanza tu semana de un vistazo.
               </h2>
               <p class="text-lg text-gray-700 dark:text-gray-300">
-                Las gráficas te muestran tu media diaria de calorías frente a tu
-                objetivo, lo que llevas registrado y lo que te queda para
-                completar la semana, además del porcentaje de cada macronutriente
-                que alcanzas cada día.
+                Tus estadísticas reúnen todo lo que necesitas para saber si vas
+                por buen camino:
               </p>
+              <ul class="space-y-3">
+                <li
+                  class="flex items-start gap-3 text-gray-700 dark:text-gray-300"
+                >
+                  <svg class="icon text-primary"
+                     aria-hidden="true"><use href="/assets/icons.svg#local_fire_department"></use></svg>
+                  <span
+                    ><strong class="text-gray-900 dark:text-white"
+                      >Presupuesto semanal de calorías:</strong
+                    >
+                    lo que llevas consumido y lo que te queda para cerrar la
+                    semana.</span
+                  >
+                </li>
+                <li
+                  class="flex items-start gap-3 text-gray-700 dark:text-gray-300"
+                >
+                  <svg class="icon text-primary"
+                     aria-hidden="true"><use href="/assets/icons.svg#donut_large"></use></svg>
+                  <span
+                    ><strong class="text-gray-900 dark:text-white"
+                      >Macros y reparto por comidas:</strong
+                    >
+                    qué porcentaje de cada macro alcanzas y en qué momento del
+                    día comes más.</span
+                  >
+                </li>
+                <li
+                  class="flex items-start gap-3 text-gray-700 dark:text-gray-300"
+                >
+                  <svg class="icon text-primary"
+                     aria-hidden="true"><use href="/assets/icons.svg#monitor_weight"></use></svg>
+                  <span
+                    ><strong class="text-gray-900 dark:text-white"
+                      >Evolución del peso:</strong
+                    >
+                    tus pesajes en una gráfica para ver la tendencia.</span
+                  >
+                </li>
+                <li
+                  class="flex items-start gap-3 text-gray-700 dark:text-gray-300"
+                >
+                  <svg class="icon text-primary"
+                     aria-hidden="true"><use href="/assets/icons.svg#event_available"></use></svg>
+                  <span
+                    ><strong class="text-gray-900 dark:text-white"
+                      >Racha de registro:</strong
+                    >
+                    los días seguidos que llevas apuntando lo que comes.</span
+                  >
+                </li>
+              </ul>
               <p class="text-lg text-gray-700 dark:text-gray-300">
-                En el calendario ves tus comidas por franjas del día y puedes
+                Y en el calendario ves tus comidas por franjas del día y puedes
                 repetirlas en otros días para ahorrar tiempo.
               </p>
             </div>
@@ -838,75 +918,9 @@
         </div>
       </section>
 
-      <!-- Nuestra historia -->
-      <section
-        class="py-20 bg-background-light dark:bg-background-dark transition-colors duration-300"
-        id="historia"
-      >
-        <div class="animate-enter max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
-            <div class="lg:w-1/2 order-2 lg:order-1">
-              <div
-                class="relative rounded-2xl overflow-hidden shadow-xl aspect-6/7 bg-gray-200 dark:bg-gray-800"
-              >
-                <img
-                  alt="Persona usando Glymo en el móvil"
-                  class="object-cover w-full h-auto"
-                  src="./assets/img/using-glymo.webp"
-                  loading="lazy"
-                  width="672"
-                  height="901"
-                  decoding="async"
-                />
-                <div
-                  class="absolute inset-0 bg-linear-to-t from-black/60 to-transparent flex items-end p-8"
-                >
-                  <p class="text-white font-medium italic">
-                    "Glymo nació para resolver un problema real y ha ido
-                    creciendo con quienes la usan."
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div class="lg:w-1/2 order-1 lg:order-2">
-              <span
-                class="text-primary font-semibold tracking-wide uppercase text-sm"
-                >Nuestra Historia
-              </span>
-              <h2
-                class="mt-2 text-3xl font-display font-bold text-gray-900 dark:text-white sm:text-4xl"
-              >
-                De una necesidad real a una app de nutrición.
-              </h2>
-              <div
-                class="mt-6 space-y-6 text-lg text-gray-600 dark:text-gray-300 leading-relaxed"
-              >
-                <p>
-                  Glymo empezó hace años como una herramienta personal. Como
-                  desarrollador, creé una primera versión para ayudar a un amigo
-                  cercano a organizar sus comidas y sus cálculos diarios en un
-                  solo lugar.
-                </p>
-                <p>
-                  Con el tiempo, la aplicación fue evolucionando y hoy se centra
-                  en la nutrición: registrar lo que comes de la forma más rápida
-                  posible, conocer tus calorías y macronutrientes y seguir tu
-                  progreso.
-                </p>
-                <p>
-                  Esa base sigue siendo la idea de Glymo: una herramienta clara,
-                  sencilla y pensada para el día a día, accesible a cualquier
-                  persona que quiera cuidar su alimentación.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <!-- Preguntas frecuentes -->
       <section
-        class="py-20 bg-white dark:bg-surface-dark"
+        class="py-20 bg-white dark:bg-surface-dark border-t border-gray-100 dark:border-gray-800"
         id="faqs"
       >
         <div class="animate-enter max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -926,11 +940,8 @@
               >
                 ¿Glymo sustituye a un nutricionista o a un profesional
                 sanitario?
-                <span
-                  class="material-icons-round transition-transform group-open:rotate-180"
-                >
-                  expand_more
-                </span>
+                <svg class="icon transition-transform group-open:rotate-180"
+                 aria-hidden="true"><use href="/assets/icons.svg#keyboard_arrow_down"></use></svg>
               </summary>
               <p class="mt-4 text-gray-700 dark:text-gray-300">
                 No. Glymo no es un dispositivo médico ni sustituye la consulta
@@ -948,11 +959,8 @@
                 class="flex cursor-pointer list-none items-center justify-between font-semibold text-gray-900 dark:text-white"
               >
                 ¿Cómo calcula Glymo mis objetivos de calorías y macros?
-                <span
-                  class="material-icons-round transition-transform group-open:rotate-180"
-                >
-                  expand_more
-                </span>
+                <svg class="icon transition-transform group-open:rotate-180"
+                 aria-hidden="true"><use href="/assets/icons.svg#keyboard_arrow_down"></use></svg>
               </summary>
               <p class="mt-4 text-gray-700 dark:text-gray-300">
                 Al registrarte, Glymo te pide tus datos físicos básicos y tus
@@ -968,11 +976,8 @@
                 class="flex cursor-pointer list-none items-center justify-between font-semibold text-gray-900 dark:text-white"
               >
                 ¿Puedo usar los objetivos que me ha dado mi nutricionista?
-                <span
-                  class="material-icons-round transition-transform group-open:rotate-180"
-                >
-                  expand_more
-                </span>
+                <svg class="icon transition-transform group-open:rotate-180"
+                 aria-hidden="true"><use href="/assets/icons.svg#keyboard_arrow_down"></use></svg>
               </summary>
               <p class="mt-4 text-gray-700 dark:text-gray-300">
                 Sí. En los ajustes puedes modificar tus datos y objetivos, y
@@ -987,11 +992,8 @@
                 class="flex cursor-pointer list-none items-center justify-between font-semibold text-gray-900 dark:text-white"
               >
                 ¿De qué formas puedo registrar mis comidas?
-                <span
-                  class="material-icons-round transition-transform group-open:rotate-180"
-                >
-                  expand_more
-                </span>
+                <svg class="icon transition-transform group-open:rotate-180"
+                 aria-hidden="true"><use href="/assets/icons.svg#keyboard_arrow_down"></use></svg>
               </summary>
               <p class="mt-4 text-gray-700 dark:text-gray-300">
                 Puedes hacerlo con una foto analizada con inteligencia
@@ -1007,12 +1009,61 @@
               <summary
                 class="flex cursor-pointer list-none items-center justify-between font-semibold text-gray-900 dark:text-white"
               >
+                ¿Cuántas fotos puedo analizar con inteligencia artificial?
+                <svg class="icon transition-transform group-open:rotate-180"
+                 aria-hidden="true"><use href="/assets/icons.svg#keyboard_arrow_down"></use></svg>
+              </summary>
+              <p class="mt-4 text-gray-700 dark:text-gray-300">
+                Puedes analizar hasta 3 fotos al día. El resto de comidas las
+                puedes registrar sin límite con el escáner de código de barras
+                o desde tu catálogo.
+              </p>
+            </details>
+
+            <details
+              class="group rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-surface-dark p-6"
+            >
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between font-semibold text-gray-900 dark:text-white"
+              >
+                ¿De dónde salen los datos de los productos escaneados?
+                <svg class="icon transition-transform group-open:rotate-180"
+                 aria-hidden="true"><use href="/assets/icons.svg#keyboard_arrow_down"></use></svg>
+              </summary>
+              <p class="mt-4 text-gray-700 dark:text-gray-300">
+                De Open Food Facts, una base de datos abierta y colaborativa de
+                productos de alimentación. Cuando registras un producto
+                escaneado, se guarda en tu catálogo junto con la porción que
+                sueles tomar.
+              </p>
+            </details>
+
+            <details
+              class="group rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-surface-dark p-6"
+            >
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between font-semibold text-gray-900 dark:text-white"
+              >
+                ¿Cómo funcionan las sugerencias de comidas?
+                <svg class="icon transition-transform group-open:rotate-180"
+                 aria-hidden="true"><use href="/assets/icons.svg#keyboard_arrow_down"></use></svg>
+              </summary>
+              <p class="mt-4 text-gray-700 dark:text-gray-300">
+                Glymo revisa lo que has registrado en las últimas dos semanas y
+                te propone repetir los desayunos, almuerzos y meriendas que más
+                se repiten. Con un toque los añades a tu día.
+              </p>
+            </details>
+
+            <details
+              class="group rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-surface-dark p-6"
+            >
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between font-semibold text-gray-900 dark:text-white"
+              >
                 ¿Qué es BEDCA?
-                <span
-                  class="material-icons-round transition-transform group-open:rotate-180"
-                >
-                  expand_more
-                </span>
+                <svg class="icon transition-transform group-open:rotate-180"
+                 aria-hidden="true"><use href="/assets/icons.svg#keyboard_arrow_down"></use></svg>
               </summary>
               <p class="mt-4 text-gray-700 dark:text-gray-300">
                 BEDCA es la Base de Datos Española de Composición de Alimentos.
@@ -1028,11 +1079,8 @@
                 class="flex cursor-pointer list-none items-center justify-between font-semibold text-gray-900 dark:text-white"
               >
                 ¿Qué ocurre con mis datos personales?
-                <span
-                  class="material-icons-round transition-transform group-open:rotate-180"
-                >
-                  expand_more
-                </span>
+                <svg class="icon transition-transform group-open:rotate-180"
+                 aria-hidden="true"><use href="/assets/icons.svg#keyboard_arrow_down"></use></svg>
               </summary>
               <p class="mt-4 text-gray-700 dark:text-gray-300">
                 Tus datos son privados y solo accesibles por ti. Glymo no vende
@@ -1054,16 +1102,12 @@
                 class="flex cursor-pointer list-none items-center justify-between font-semibold text-gray-900 dark:text-white"
               >
                 ¿Glymo es gratuita?
-                <span
-                  class="material-icons-round transition-transform group-open:rotate-180"
-                >
-                  expand_more
-                </span>
+                <svg class="icon transition-transform group-open:rotate-180"
+                 aria-hidden="true"><use href="/assets/icons.svg#keyboard_arrow_down"></use></svg>
               </summary>
               <p class="mt-4 text-gray-700 dark:text-gray-300">
-                Actualmente, Glymo es gratuita. En el futuro podrían
-                incorporarse opciones como publicidad para ayudar a cubrir los
-                costes de mantenimiento y desarrollo de la plataforma.
+                Sí. Glymo es gratuita: te registras y usas todas sus funciones
+                sin pagar nada.
               </p>
             </details>
 
@@ -1074,11 +1118,8 @@
                 class="flex cursor-pointer list-none items-center justify-between font-semibold text-gray-900 dark:text-white"
               >
                 ¿En qué dispositivos está disponible Glymo?
-                <span
-                  class="material-icons-round transition-transform group-open:rotate-180"
-                >
-                  expand_more
-                </span>
+                <svg class="icon transition-transform group-open:rotate-180"
+                 aria-hidden="true"><use href="/assets/icons.svg#keyboard_arrow_down"></use></svg>
               </summary>
               <p class="mt-4 text-gray-700 dark:text-gray-300">
                 Glymo está disponible en versión web. Está previsto su
@@ -1126,7 +1167,7 @@
               <div
                 class="w-16 h-16 bg-green-100 dark:bg-green-900/30 rounded-2xl flex items-center justify-center mb-6 text-green-600 dark:text-green-400"
               >
-                <span class="material-icons-round text-4xl">android</span>
+                <svg class="icon text-4xl" aria-hidden="true"><use href="/assets/icons.svg#android"></use></svg>
               </div>
               <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-2">
                 Android
@@ -1142,7 +1183,7 @@
                 >
                   <img
                     loading="lazy"
-                    alt="Android QR Code"
+                    alt="Código QR para abrir Glymo en el móvil"
                     class="w-40 h-40 object-contain"
                     src="./assets/img/glymo-qr.webp"
                     width="180"
@@ -1180,7 +1221,7 @@
               <div
                 class="w-16 h-16 bg-green-100 dark:bg-green-900/30 rounded-2xl flex items-center justify-center mb-6 text-green-600 dark:text-green-400"
               >
-                <span class="material-icons-round text-4xl">android</span>
+                <svg class="icon text-4xl" aria-hidden="true"><use href="/assets/icons.svg#android"></use></svg>
               </div>
               <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-2">
                 Android
@@ -1198,9 +1239,8 @@
                     <div
                       class="w-16 h-16 bg-green-50 dark:bg-green-900/30 text-green-600 dark:text-green-400 rounded-2xl flex items-center justify-center border-2 border-white dark:border-gray-800 shadow-sm mb-3 group-hover:scale-110 transition-transform"
                     >
-                      <span class="material-icons-round text-3xl"
-                        >language</span
-                      >
+                      <svg class="icon text-3xl"
+                         aria-hidden="true"><use href="/assets/icons.svg#language"></use></svg>
                     </div>
                     <span
                       class="text-sm font-semibold text-gray-900 dark:text-white"
@@ -1217,9 +1257,8 @@
                     <div
                       class="w-16 h-16 bg-green-50 dark:bg-green-900/30 text-green-600 dark:text-green-400 rounded-2xl flex items-center justify-center border-2 border-white dark:border-gray-800 shadow-sm mb-3 group-hover:scale-110 transition-transform"
                     >
-                      <span class="material-icons-round text-3xl"
-                        >more_vert</span
-                      >
+                      <svg class="icon text-3xl"
+                         aria-hidden="true"><use href="/assets/icons.svg#more_vert"></use></svg>
                     </div>
                     <span
                       class="text-sm font-semibold text-gray-900 dark:text-white"
@@ -1234,9 +1273,8 @@
                     <div
                       class="w-16 h-16 bg-green-50 dark:bg-green-900/30 text-green-600 dark:text-green-400 rounded-2xl flex items-center justify-center border-2 border-white dark:border-gray-800 shadow-sm mb-3 group-hover:scale-110 transition-transform"
                     >
-                      <span class="material-icons-round text-3xl"
-                        >install_desktop</span
-                      >
+                      <svg class="icon text-3xl"
+                         aria-hidden="true"><use href="/assets/icons.svg#install_desktop"></use></svg>
                     </div>
                     <span
                       class="text-sm font-semibold text-gray-900 dark:text-white"
@@ -1252,10 +1290,8 @@
                 class="bg-gray-50 dark:bg-gray-700/50 rounded-xl p-4 text-sm text-gray-600 dark:text-gray-300 w-full"
               >
                 <span class="flex items-center justify-center gap-2">
-                  <span
-                    class="material-icons-round text-base text-green-600 dark:text-green-400"
-                    >info</span
-                  >
+                  <svg class="icon text-base text-green-600 dark:text-green-400"
+                     aria-hidden="true"><use href="/assets/icons.svg#info"></use></svg>
                   Funciona como una app nativa en Android
                 </span>
               </div>
@@ -1268,7 +1304,7 @@
               <div
                 class="w-16 h-16 bg-gray-100 dark:bg-gray-700 rounded-2xl flex items-center justify-center mb-6 text-gray-900 dark:text-white"
               >
-                <span class="material-icons-round text-4xl">apple</span>
+                <svg class="icon text-4xl" aria-hidden="true"><use href="/assets/icons.svg#ios"></use></svg>
               </div>
               <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-2">
                 Instalación en iOS (Web App)
@@ -1286,7 +1322,7 @@
                     <div
                       class="w-16 h-16 bg-blue-50 dark:bg-blue-900 text-blue-600 dark:text-blue-400 rounded-2xl flex items-center justify-center border-2 border-white dark:border-gray-800 shadow-sm mb-3 group-hover:scale-110 transition-transform"
                     >
-                      <span class="material-icons-round text-3xl">explore</span>
+                      <svg class="icon text-3xl" aria-hidden="true"><use href="/assets/icons.svg#explore"></use></svg>
                     </div>
                     <span
                       class="text-sm font-semibold text-gray-900 dark:text-white"
@@ -1303,9 +1339,8 @@
                     <div
                       class="w-16 h-16 bg-blue-50 dark:bg-blue-900 text-blue-600 dark:text-blue-400 rounded-2xl flex items-center justify-center border-2 border-white dark:border-gray-800 shadow-sm mb-3 group-hover:scale-110 transition-transform"
                     >
-                      <span class="material-icons-round text-3xl"
-                        >ios_share</span
-                      >
+                      <svg class="icon text-3xl"
+                         aria-hidden="true"><use href="/assets/icons.svg#ios_share"></use></svg>
                     </div>
                     <span
                       class="text-sm font-semibold text-gray-900 dark:text-white"
@@ -1319,7 +1354,7 @@
                     <div
                       class="w-16 h-16 bg-blue-50 dark:bg-blue-900 text-blue-600 dark:text-blue-400 rounded-2xl flex items-center justify-center border-2 border-white dark:border-gray-800 shadow-sm mb-3 group-hover:scale-110 transition-transform"
                     >
-                      <span class="material-icons-round text-3xl">add_box</span>
+                      <svg class="icon text-3xl" aria-hidden="true"><use href="/assets/icons.svg#add_box"></use></svg>
                     </div>
                     <span
                       class="text-sm font-semibold text-gray-900 dark:text-white"
@@ -1337,9 +1372,8 @@
                 <span
                   class="flex items-center justify-center gap-2 text-blue-900 dark:text-blue-400"
                 >
-                  <span class="material-icons-round text-base text-blue-600"
-                    >info</span
-                  >
+                  <svg class="icon text-base text-blue-600"
+                     aria-hidden="true"><use href="/assets/icons.svg#info"></use></svg>
                   Funciona como una app nativa
                 </span>
               </div>
@@ -1373,6 +1407,15 @@
               </p>
             </div>
             <form class="space-y-6" id="formulario-contacto">
+              <!-- Honeypot anti-spam de Formspree: los bots lo rellenan, las personas no lo ven -->
+              <input
+                type="text"
+                name="_gotcha"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+                class="hidden"
+              />
               <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
                   <label

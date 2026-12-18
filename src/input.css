@@ -1,6 +1,23 @@
 @import "tailwindcss";
 
+/* Tipografía: Plus Jakarta Sans (variable, OFL), alojada en el propio sitio */
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url("/assets/fonts/plus-jakarta-sans-latin-wght.woff2")
+    format("woff2-variations");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 @theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
   --color-primary: #d6006e;
   --color-primary-dark: #a80056;
   --color-background-light: #f9fafb;
@@ -24,8 +41,18 @@
 
 
 
-.material-icons-round.hidden {
-  display: none;
+/* Iconos SVG del sprite /assets/icons.svg. Tamaño = font-size (24px por defecto,
+   se cambia con text-xl, text-2xl...) y color = color del texto. */
+@layer components {
+  .icon {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    font-size: 24px;
+    fill: currentColor;
+    flex-shrink: 0;
+    vertical-align: middle;
+  }
 }
 
 html {

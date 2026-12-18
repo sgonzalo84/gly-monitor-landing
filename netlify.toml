@@ -1,0 +1,8 @@
+# Netlify genera el CSS en cada despliegue: no hace falta ejecutar `npm run build`
+# antes de subir. src/output.css no se versiona (está en .gitignore).
+[build]
+  command = "npm run build"
+  publish = "src"
+
+[build.environment]
+  NODE_VERSION = "22"

@@ -16,19 +16,16 @@
     <meta property="og:description" content="Condiciones de uso de Glymo, la aplicación para registrar tus comidas y seguir tus calorías y macros." />
     <meta
       property="og:image"
-      content="https://www.glymo.es/assets/img/og-glymo.png"
+      content="https://www.glymo.es/og-glymo.png"
     />
     <meta property="og:url" content="https://www.glymo.es/terminos.html" />
 
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="preload"
-      href="https://fonts.googleapis.com/icon?family=Material+Icons+Round"
-      as="style"
-      onload="
-        this.onload = null;
-        this.rel = 'stylesheet';
-      "
+      href="/assets/fonts/plus-jakarta-sans-latin-wght.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
     />
     <link rel="stylesheet" href="./output.css" />
     <link
@@ -61,12 +58,6 @@
       href="./assets/favicon/apple-touch-icon.png"
     />
 
-    <noscript>
-      <link
-        href="https://fonts.googleapis.com/icon?family=Material+Icons+Round"
-        rel="stylesheet"
-      />
-    </noscript>
   </head>
 
   <body
@@ -89,9 +80,7 @@
         <div
           class="bg-pink-50 dark:bg-pink-900/10 border border-pink-100 dark:border-pink-900/30 rounded-2xl p-6 mb-12 flex gap-4 items-start"
         >
-          <span class="material-icons-round text-primary text-3xl shrink-0">
-            warning_amber
-          </span>
+          <svg class="icon text-primary text-3xl shrink-0" aria-hidden="true"><use href="/assets/icons.svg#warning"></use></svg>
           <div>
             <h3 class="font-bold text-primary mb-1">Aviso Importante</h3>
             <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
@@ -145,7 +134,9 @@
               usuario. El usuario se compromete a utilizar la aplicación de
               forma responsable y conforme a la legislación vigente. Glymo se
               ofrece, en esta fase, de forma gratuita y puede estar en evolución
-              continua.
+              continua. En el futuro podrían incorporarse opciones como
+              publicidad para ayudar a cubrir los costes de mantenimiento y
+              desarrollo de la plataforma.
             </p>
 
             <div

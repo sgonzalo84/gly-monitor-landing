@@ -63,10 +63,10 @@ function showToast(message, type = "success") {
   const icon = type === "success" ? "check_circle" : "error";
   const iconColor = type === "success" ? "text-green-500" : "text-red-500";
   toast.innerHTML = `
-        <span class="material-icons-round ${iconColor}">${icon}</span>
+        <svg class="icon ${iconColor}" aria-hidden="true"><use href="/assets/icons.svg#${icon}"></use></svg>
         <p class="flex-1 text-gray-800 font-medium">${message}</p>
-        <button onclick="this.parentElement.remove()" class="material-icons-round text-gray-400 hover:text-gray-600 text-xl">
-          close
+        <button onclick="this.parentElement.remove()" aria-label="Cerrar" class="text-gray-400 hover:text-gray-600">
+          <svg class="icon text-xl" aria-hidden="true"><use href="/assets/icons.svg#close"></use></svg>
         </button>
       `;
 

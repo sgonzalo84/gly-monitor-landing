@@ -16,19 +16,16 @@
     <meta property="og:description" content="Qué datos tratamos en Glymo, para qué los usamos, cómo los protegemos y cuáles son tus derechos." />
     <meta
       property="og:image"
-      content="https://www.glymo.es/assets/img/og-glymo.png"
+      content="https://www.glymo.es/og-glymo.png"
     />
     <meta property="og:url" content="https://www.glymo.es/privacidad.html" />
 
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="preload"
-      href="https://fonts.googleapis.com/icon?family=Material+Icons+Round"
-      as="style"
-      onload="
-        this.onload = null;
-        this.rel = 'stylesheet';
-      "
+      href="/assets/fonts/plus-jakarta-sans-latin-wght.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
     />
     <link rel="stylesheet" href="./output.css" />
     <link
@@ -61,12 +58,6 @@
       href="./assets/favicon/apple-touch-icon.png"
     />
 
-    <noscript>
-      <link
-        href="https://fonts.googleapis.com/icon?family=Material+Icons+Round"
-        rel="stylesheet"
-      />
-    </noscript>
   </head>
 
   <body
@@ -100,7 +91,7 @@
               <div
                 class="w-10 h-10 rounded-lg bg-pink-100 dark:bg-pink-900/30 flex items-center justify-center text-primary"
               >
-                <span class="material-icons-round">analytics</span>
+                <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#analytics"></use></svg>
               </div>
               <h2
                 class="text-2xl font-display font-bold text-gray-900 dark:text-white"
@@ -147,7 +138,7 @@
               <div
                 class="w-10 h-10 rounded-lg bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-blue-600"
               >
-                <span class="material-icons-round">insights</span>
+                <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#trending_up"></use></svg>
               </div>
               <h2
                 class="text-2xl font-display font-bold text-gray-900 dark:text-white"
@@ -183,7 +174,7 @@
               <div
                 class="w-10 h-10 rounded-lg bg-green-100 dark:bg-green-900/30 flex items-center justify-center text-green-600"
               >
-                <span class="material-icons-round">lock</span>
+                <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#lock"></use></svg>
               </div>
               <h2
                 class="text-2xl font-display font-bold text-gray-900 dark:text-white"
@@ -218,7 +209,7 @@
               <div
                 class="w-10 h-10 rounded-lg bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center text-purple-600"
               >
-                <span class="material-icons-round">gavel</span>
+                <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#gavel"></use></svg>
               </div>
               <h2
                 class="text-2xl font-display font-bold text-gray-900 dark:text-white"
@@ -267,7 +258,7 @@
               <div
                 class="w-10 h-10 rounded-lg bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center text-orange-600"
               >
-                <span class="material-icons-round">hub</span>
+                <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#hub"></use></svg>
               </div>
               <h2
                 class="text-2xl font-display font-bold text-gray-900 dark:text-white"
@@ -314,7 +305,7 @@
               <div
                 class="w-10 h-10 rounded-lg bg-yellow-100 dark:bg-yellow-900/30 flex items-center justify-center text-yellow-600"
               >
-                <span class="material-icons-round">cookie</span>
+                <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#cookie"></use></svg>
               </div>
               <h2
                 class="text-2xl font-display font-bold text-gray-900 dark:text-white"

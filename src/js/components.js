@@ -123,11 +123,6 @@ class GlymoLandingHeader extends HTMLElement {
             >
             <a
               class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary px-3 transition-colors text-sm font-medium"
-              href="/#historia"
-              >Nuestra historia</a
-            >
-            <a
-              class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary px-3 transition-colors text-sm font-medium"
               href="/#faqs"
               >Preguntas frecuentes</a
             >
@@ -148,26 +143,20 @@ class GlymoLandingHeader extends HTMLElement {
               class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-500 dark:text-gray-300 focus:outline-none focus:ring-2 focus:ring-primary"
               id="theme-toggle"
             >
-              <span
-                class="material-icons-round hidden"
+              <svg class="icon hidden"
                 id="theme-toggle-dark-icon"
-                >dark_mode</span
-              >
-              <span
-                class="material-icons-round hidden"
+                 aria-hidden="true"><use href="/assets/icons.svg#dark_mode"></use></svg>
+              <svg class="icon hidden"
                 id="theme-toggle-light-icon"
-                >light_mode</span
-              >
+                 aria-hidden="true"><use href="/assets/icons.svg#light_mode"></use></svg>
             </button>
            
             <button
               class="md:hidden p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-500 dark:text-gray-300 focus:outline-none focus:ring-2 focus:ring-primary"
               id="mobile-menu-button"
             >
-              <span class="material-icons-round" id="menu-icon">menu</span>
-              <span class="material-icons-round hidden" id="close-icon">
-                close
-              </span>
+              <svg class="icon" id="menu-icon" aria-hidden="true"><use href="/assets/icons.svg#menu"></use></svg>
+              <svg class="icon hidden" id="close-icon" aria-hidden="true"><use href="/assets/icons.svg#close"></use></svg>
             </button>
           </div>
         </div>
@@ -190,11 +179,6 @@ class GlymoLandingHeader extends HTMLElement {
             class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
             href="/#como-funciona"
             >Cómo funciona</a
-          >
-          <a
-            class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
-            href="/#historia"
-            >Nuestra historia</a
           >
           <a
             class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
@@ -258,32 +242,27 @@ class GlymoLandingFooter extends HTMLElement {
               </p>
               <a
                 class="text-sm text-gray-600 dark:text-gray-300 hover:text-primary transition-colors"
-                href="#funcionalidades"
+                href="/#funcionalidades"
                 >Funcionalidades</a
               >
               <a
                 class="text-sm text-gray-600 dark:text-gray-300 hover:text-primary transition-colors"
-                href="#como-funciona"
+                href="/#como-funciona"
                 >Cómo funciona</a
               >
               <a
                 class="text-sm text-gray-600 dark:text-gray-300 hover:text-primary transition-colors"
-                href="#historia"
-                >Nuestra Historia</a
-              >
-              <a
-                class="text-sm text-gray-600 dark:text-gray-300 hover:text-primary transition-colors"
-                href="#faqs"
+                href="/#faqs"
                 >Preguntas frecuentes</a
               >
               <a
                 class="text-sm text-gray-600 dark:text-gray-300 hover:text-primary transition-colors"
-                href="#descargar-app"
+                href="/#descargar-app"
                 >APPs</a
               >
               <a
                 class="text-sm text-gray-600 dark:text-gray-300 hover:text-primary transition-colors"
-                href="#contacto"
+                href="/#contacto"
                 >Contacto</a
               >
               <a
